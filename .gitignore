@@ -1,0 +1,16 @@
+**/*~
+**/\#*
+**/*.o
+**/*.s
+**/a.out
+/tmp*
+/thirdparty
+/opticore
+/test/*.exe
+/stage2
+/demo
+/make
+/wsl
+DEMO_SUMMARY.md
+DETAILED_EXPLANATION.md
+TEST_RESULTS.md

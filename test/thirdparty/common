@@ -1,0 +1,11 @@
+make="make -j$(nproc)"
+opticore=`pwd`/opticore
+
+dir=$(basename -s .git $repo)
+
+set -e -x
+
+mkdir -p thirdparty
+cd thirdparty
+[ -d $dir ] || git clone $repo
+cd $dir
